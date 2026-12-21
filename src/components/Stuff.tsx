@@ -31,6 +31,7 @@ function Resume() {
           <div><Avatar src="/posts/2026/264.jpg" alt="1" width={200} height={50} /></div>
           <div><Avatar src="/posts/2026/267.jpg" alt="1" width={200} height={50} /></div>
           <div><Avatar src="/posts/2026/265.jpg" alt="1" width={200} height={50} /></div>
+          <div><Avatar src="/posts/2026/2613.jpg" alt="1" width={200} height={50} /></div>
         </div>
          <div style={{display:"flex", flexDirection:"row",}}>
         <div><Avatar src="/posts/2026/268.jpg" alt="1" width={200} height={50} /></div>
@@ -42,6 +43,9 @@ function Resume() {
          <div style={{display:"flex", flexDirection:"row",}}>
           <div><Avatar src="/posts/2026/266.jpg" alt="1" width={200} height={50} /></div>
           <div><Avatar src="/posts/2026/262.jpg" alt="1" width={200} height={50} /></div>
+          <div><Avatar src="/posts/2026/2615.jpg" alt="1" width={200} height={50} /></div>
+          <div><Avatar src="/posts/2026/2614.jpg" alt="1" width={200} height={50} /></div>
+          <div><Avatar src="/posts/2026/2616.jpg" alt="1" width={200} height={50} /></div>
         </div>
         
         <p></p>
